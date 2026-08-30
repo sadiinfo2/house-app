@@ -1,0 +1,31 @@
+<?php
+
+return [
+    'properties' => 'প্রপার্টি',
+    'property' => 'প্রপার্টি',
+    'add_property' => 'প্রপার্টি যোগ করুন',
+    'edit_property' => 'প্রপার্টি সম্পাদনা',
+    'property_details' => 'প্রপার্টির বিস্তারিত',
+    'property_name' => 'প্রপার্টির নাম',
+    'property_type' => 'প্রপার্টির ধরন',
+    'property_code' => 'প্রপার্টি কোড',
+    'all_properties' => 'সকল প্রপার্টি',
+    'total_floors' => 'মোট ফ্লোর',
+    'total_units' => 'মোট ইউনিট',
+    'occupied_units' => 'ভাড়াকৃত',
+    'vacant_units' => 'খালি',
+    'monthly_rent_potential' => 'সম্ভাব্য মাসিক ভাড়া',
+    'add_floor' => 'ফ্লোর যোগ করুন',
+    'add_unit' => 'ইউনিট যোগ করুন',
+    'select_type' => 'ধরন নির্বাচন করুন',
+    'select_status' => 'অবস্থা নির্বাচন করুন',
+    'search_placeholder' => 'নাম, কোড বা ঠিকানা দিয়ে খুঁজুন...',
+    'no_properties' => 'কোনো প্রপার্টি পাওয়া যায়নি। শুরু করতে প্রথম প্রপার্টি যোগ করুন।',
+    'created' => 'প্রপার্টি সফলভাবে তৈরি হয়েছে।',
+    'updated' => 'প্রপার্টি সফলভাবে হালনাগাদ হয়েছে।',
+    'deleted' => 'প্রপার্টি সফলভাবে মুছে ফেলা হয়েছে।',
+    'status' => [
+        'active' => 'সক্রিয়',
+        'inactive' => 'নিষ্ক্রিয়',
+    ],
+];

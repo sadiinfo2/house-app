@@ -1,0 +1,17 @@
+<?php
+
+namespace Modules\Admin\Http\Controllers;
+
+use App\Http\Controllers\Controller;
+use Illuminate\View\View;
+use Spatie\Permission\Models\Role;
+
+class RoleController extends Controller
+{
+    public function index(): View
+    {
+        $roles = Role::withCount(['users', 'permissions'])->get();
+
+        return view('admin::roles.index', compact('roles'));
+    }
+}

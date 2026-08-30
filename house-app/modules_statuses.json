@@ -1,0 +1,7 @@
+{
+    "Auth": true,
+    "Admin": true,
+    "Billing": true,
+    "Marketing": true,
+    "Property": true
+}

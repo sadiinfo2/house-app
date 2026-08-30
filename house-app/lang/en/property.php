@@ -1,0 +1,31 @@
+<?php
+
+return [
+    'properties' => 'Properties',
+    'property' => 'Property',
+    'add_property' => 'Add Property',
+    'edit_property' => 'Edit Property',
+    'property_details' => 'Property Details',
+    'property_name' => 'Property Name',
+    'property_type' => 'Property Type',
+    'property_code' => 'Property Code',
+    'all_properties' => 'All Properties',
+    'total_floors' => 'Total Floors',
+    'total_units' => 'Total Units',
+    'occupied_units' => 'Occupied',
+    'vacant_units' => 'Vacant',
+    'monthly_rent_potential' => 'Monthly Rent Potential',
+    'add_floor' => 'Add Floor',
+    'add_unit' => 'Add Unit',
+    'select_type' => 'Select Type',
+    'select_status' => 'Select Status',
+    'search_placeholder' => 'Search by name, code or address...',
+    'no_properties' => 'No properties found. Add your first property to get started.',
+    'created' => 'Property created successfully.',
+    'updated' => 'Property updated successfully.',
+    'deleted' => 'Property deleted successfully.',
+    'status' => [
+        'active' => 'Active',
+        'inactive' => 'Inactive',
+    ],
+];

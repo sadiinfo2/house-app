@@ -2,13 +2,14 @@
 
 namespace Database\Seeders;
 
-use App\Models\Account;
-use App\Models\Plan;
-use App\Models\Slide;
-use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\Hash;
+use Modules\Admin\Models\Slide;
+use Modules\Auth\Models\User;
+use Modules\Billing\Models\Account;
+use Modules\Billing\Models\Plan;
+use Modules\Property\Database\Seeders\PropertyDatabaseSeeder;
 
 class DatabaseSeeder extends Seeder
 {
@@ -16,6 +17,8 @@ class DatabaseSeeder extends Seeder
 
     public function run(): void
     {
+        $this->call(RolePermissionSeeder::class);
+        $this->call(PropertyDatabaseSeeder::class);
         $this->seedPlans();
         $this->seedUsersAndAccount();
         $this->seedSlides();
@@ -77,6 +80,9 @@ class DatabaseSeeder extends Seeder
 
         $admin->forceFill(['account_id' => $account->id])->save();
         $tenant->forceFill(['account_id' => $account->id])->save();
+
+        $admin->syncRoles(['super-admin']);
+        $tenant->syncRoles(['tenant']);
     }
 
     private function seedSlides(): void
